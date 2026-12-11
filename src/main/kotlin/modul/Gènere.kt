@@ -1,6 +1,7 @@
 package modul
 
-enum class Gènere {
-    MUJER,
-    HOMBRE
+enum class Gènere (var Genero: Int) {
+    Mujer (),
+    Hombre (2),
+    Otro (3)
 }

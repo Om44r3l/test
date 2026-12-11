@@ -1,5 +1,9 @@
+import modul.Gènere
+import modul.Persona
+
 fun main() {
 
+    var listaPersona: MutableList<Persona> = mutableListOf()
     menuPrincipal()
 
 }
@@ -36,12 +40,52 @@ fun menuPrincipal() {
     } while (respuestaUsuario != 6)
 }
 
-fun añadirPersona() {}
+fun añadirPersona(listaPersona: MutableList<Persona>) {
 
-fun listarPersonas() {}
+    print("Veo que quieres añadir personas a la lista, dime el nombre: ")
+    var nombrePersona = readln()
 
-fun mirarCorreo() {}
+    print("Ahora dime el apellido: ")
+    var apellidoPersona = readln()
 
-fun medianaEdad() {}
+    print("Ahora dime el correo electronico: ")
+    var correuElectronicPersona = readln()
 
-fun verMenores() {}
+    print("Ahora dime la edad: ")
+    var edatPersona = readln()
+
+    var genero = print("""Ahora dime el genero: 
+        1. Mujer
+        2. Hombre
+        3. Otro
+    """.trimMargin())
+    var respuestaUsuarioGenero = readln()
+    when(respuestaUsuarioGenero) {
+        1 -> Gènere = Gènere.Mujer
+        2 ->
+    }
+
+    var persona1: Persona = Persona(nombrePersona, apellidoPersona, )
+
+
+
+
+    listaPersona.add()
+
+}
+
+fun listarPersonas(listaPersona: MutableList<Persona>) {
+
+}
+
+fun mirarCorreo(listaPersona: MutableList<Persona>) {
+
+}
+
+fun medianaEdad(listaPersona: MutableList<Persona>) {
+
+}
+
+fun verMenores(listaPersona: MutableList<Persona>) {
+
+}
