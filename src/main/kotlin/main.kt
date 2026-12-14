@@ -41,37 +41,42 @@ fun menuPrincipal() {
 }
 
 fun añadirPersona(listaPersona: MutableList<Persona>) {
-
     print("Veo que quieres añadir personas a la lista, dime el nombre: ")
-    var nombrePersona = readln()
+    val nombrePersona = readln()
 
     print("Ahora dime el apellido: ")
-    var apellidoPersona = readln()
+    val apellidoPersona = readln()
 
     print("Ahora dime el correo electronico: ")
-    var correuElectronicPersona = readln()
+    val correuElectronicPersona = readln()
 
     print("Ahora dime la edad: ")
-    var edatPersona = readln()
+    val edatPersona = readln().toInt()
 
-    var genero = print("""Ahora dime el genero: 
+    var menuGenero = """Ahora dime el genero:
         1. Mujer
         2. Hombre
         3. Otro
-    """.trimMargin())
-    var respuestaUsuarioGenero = readln()
-    when(respuestaUsuarioGenero) {
-        1 -> Gènere = Gènere.Mujer
-        2 ->
+    """.trimMargin()
+    println(menuGenero)
+    val respuestaUsuarioGenero = readln()
+
+    val genero: Gènere = when (respuestaUsuarioGenero) {
+        "1" -> Gènere.Mujer
+        "2" -> Gènere.Hombre
+        "3" -> Gènere.Otro
+        else -> Gènere.Otro
     }
 
-    var persona1: Persona = Persona(nombrePersona, apellidoPersona, )
+    val persona = Persona(
+        nombrePersona,
+        apellidoPersona,
+        correuElectronicPersona,
+        edatPersona,
+        genero
+    )
 
-
-
-
-    listaPersona.add()
-
+    listaPersona.add(persona)
 }
 
 fun listarPersonas(listaPersona: MutableList<Persona>) {
