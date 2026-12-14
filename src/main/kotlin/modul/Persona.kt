@@ -1,6 +1,6 @@
 package modul
 
-class Persona(
+data class Persona(
     var nom: String,
     var cognom: String,
     var correuElectronic: String,
